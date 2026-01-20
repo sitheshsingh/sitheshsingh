@@ -1,6 +1,17 @@
+## Hi there 👋, I'm Sithesh singh j
+A passionated data analyst skilled in data analysis || data cleaning & transforming into insights | Advance excel | MS SQL | powerBI | python
 
+ Email me @ **sitheshsingh@gmail.com** for any query
+
+* 🔭 aspiring data analyst fresher 
+- 🌱 I’m currently working on data analysis project.
+- ⚡ i have completed data analyst course @ The XL Academy
+- 🤔 I’m looking for oppurtunities as junior data analyst ..
+- 💬 Ask me about data analytics.
+- 📫 Linkidin profile: www.linkedin.com/in/sithesh-singh-60a353335
+- ⚡ Fun fact: playing with data transforming into useful business insights
 --
-## 🌐 Socials:
+ ## 🌐 Socials:
 [connnect through] [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/sithesh-singh-60a353335) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sitheshsingh@gmail.com) 
 
 # 💻 Tech Stack:
